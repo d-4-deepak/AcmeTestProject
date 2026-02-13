@@ -1,0 +1,6 @@
+{
+  "Name": "AcmeTestProject",
+  "ProjectType": "Tests",
+  "Description": "",
+  "MainFile": "Main.xaml"
+}
